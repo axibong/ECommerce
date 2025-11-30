@@ -1,0 +1,4 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Sat Nov 29 21:08:05 CST 2025
+@default-nexus-http\://192.168.2.222\:8081/nexus/content/groups/public/.lastUpdated=1764421685699
+http\://192.168.2.222\:8081/nexus/content/groups/public/.error=Could not transfer artifact com.mysql\:mysql-connector-j\:pom\:8.0.33 from/to nexus (http\://192.168.2.222\:8081/nexus/content/groups/public/)\: Connect to 192.168.2.222\:8081 [/192.168.2.222] failed\: Connect timed out
